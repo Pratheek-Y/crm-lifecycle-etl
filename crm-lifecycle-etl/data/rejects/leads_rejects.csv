@@ -1,0 +1,10 @@
+lead_id,first_name,last_name,email,phone,company,company_size,industry,country,source,lead_status,created_date,owner,reject_reason
+L8000,Anon,Visitor0,,,,,,,Website,New,2026-11-09,,Missing or invalid email
+L8001,Anon,Visitor1,,,,,,,Website,New,2026-10-31,,Missing or invalid email
+L8002,Anon,Visitor2,,,,,,,Website,New,2026-11-04,,Missing or invalid email
+L8003,Anon,Visitor3,,,,,,,Website,New,2026-11-02,,Missing or invalid email
+L8004,Anon,Visitor4,,,,,,,Website,New,2026-10-28,,Missing or invalid email
+L8500,Bad,Email0,john.doe@@mail.com,,Test Co,10,Retail,India,Trade Show,New,2026-09-26,,Missing or invalid email
+L8501,Bad,Email1,no-at-sign.com,,Test Co,10,Retail,India,Trade Show,New,2026-10-22,,Missing or invalid email
+L8502,Bad,Email2,a@b,,Test Co,10,Retail,India,Trade Show,New,2026-10-16,,Missing or invalid email
+L8503,Bad,Email3,x y@z.com,,Test Co,10,Retail,India,Trade Show,New,2026-09-23,,Missing or invalid email

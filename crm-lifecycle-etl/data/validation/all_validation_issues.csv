@@ -1,0 +1,6 @@
+dataset,issue,records
+activities,DUPLICATE_ID,12
+activities,INVALID_LEAD_REFERENCE,11
+opportunities,ID_COLUMN_NOT_FOUND,99
+orders,INVALID_LEAD_REFERENCE,2
+tickets,INVALID_LEAD_REFERENCE,1

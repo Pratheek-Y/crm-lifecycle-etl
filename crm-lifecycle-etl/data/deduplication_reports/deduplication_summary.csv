@@ -1,0 +1,6 @@
+Dataset,Original Records,Duplicate Records Removed,Orphan Records,Missing Lead References,Final Valid Records
+leads,250,0,0,0,250
+activities,959,6,11,0,942
+opportunities,99,0,0,0,99
+orders,68,0,2,0,66
+tickets,82,0,1,0,81

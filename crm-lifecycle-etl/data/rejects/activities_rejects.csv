@@ -1,0 +1,5 @@
+activity_id,lead_id,activity_type,activity_date,reject_reason
+A00954,L0189,demo_request,2026-12-23,Future-dated activity
+A00955,L0072,demo_request,2026-12-01,Future-dated activity
+A00956,L0166,demo_request,2026-12-18,Future-dated activity
+A00957,L0023,demo_request,2026-11-26,Future-dated activity
